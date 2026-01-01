@@ -34,6 +34,7 @@
 
 ## class-wordpress.php
 
+- [`microsub_dashboard_feeds`](microsub_dashboard_feeds) Filter to register dashboard RSS feeds with Microsub.
 - [`microsub_events_location`](microsub_events_location) Filter the location used for WordPress Events.
 
 ## microsub.php
