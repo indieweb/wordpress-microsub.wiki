@@ -23,7 +23,7 @@ add_filter( 'microsub_adapters', 'my_microsub_adapters_callback' );
 
 ## Files
 
-- [microsub.php:88](https://github.com/pfefferle/wordpress-microsub/blob/main/microsub.php#L88)
+- [microsub.php:89](https://github.com/pfefferle/wordpress-microsub/blob/main/microsub.php#L89)
 ```php
 \apply_filters( 'microsub_adapters', array() )
 ```
