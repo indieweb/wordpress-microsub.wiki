@@ -27,7 +27,7 @@ add_filter( 'microsub_dashboard_feeds', 'my_microsub_dashboard_feeds_callback' )
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:439](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L439)
+- [includes/adapters/class-wordpress.php:440](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L440)
 ```php
 \apply_filters( 'microsub_dashboard_feeds', array() )
 ```
