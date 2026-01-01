@@ -34,7 +34,8 @@
 
 ## class-wordpress.php
 
-- [`microsub_events_locations`](microsub_events_locations) Filter the list of locations to try for events.
+- [`microsub_events_location`](microsub_events_location) Filter the location used for WordPress Events.
+- [`wp_dashboard_setup`](wp_dashboard_setup)
 
 ## microsub.php
 

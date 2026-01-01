@@ -25,7 +25,7 @@ add_filter( 'microsub_events_location', 'my_microsub_events_location_callback', 
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:282](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L282)
+- [includes/adapters/class-wordpress.php:339](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L339)
 ```php
 \apply_filters( 'microsub_events_location', $location, $user_id )
 ```
