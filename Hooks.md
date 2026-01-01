@@ -32,6 +32,10 @@
 - [`microsub_unmute`](microsub_unmute)
 - [`microsub_update_channel`](microsub_update_channel)
 
+## class-wordpress.php
+
+- [`microsub_events_location`](microsub_events_location) Filter the location used for WordPress Events.
+
 ## microsub.php
 
 - [`microsub_adapters`](microsub_adapters) Filters the list of registered adapters.
