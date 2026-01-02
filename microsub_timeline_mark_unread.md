@@ -26,7 +26,7 @@ add_filter( 'microsub_timeline_mark_unread', 'my_microsub_timeline_mark_unread_c
 
 ## Files
 
-- [includes/class-rest-controller.php:469](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L469)
+- [includes/class-rest-controller.php:473](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L473)
 ```php
 \apply_filters( 'microsub_timeline_mark_unread', null, $channel, $entries, $user_id )
 ```

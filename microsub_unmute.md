@@ -26,7 +26,7 @@ add_filter( 'microsub_unmute', 'my_microsub_unmute_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-rest-controller.php:641](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L641)
+- [includes/class-rest-controller.php:645](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L645)
 ```php
 \apply_filters( 'microsub_unmute', null, $channel, $url, $user_id )
 ```

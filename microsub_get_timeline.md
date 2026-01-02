@@ -24,7 +24,7 @@ add_filter( 'microsub_get_timeline', 'my_microsub_get_timeline_callback', 10, 3 
 
 ## Files
 
-- [includes/class-rest-controller.php:400](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L400)
+- [includes/class-rest-controller.php:404](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L404)
 ```php
 \apply_filters( 'microsub_get_timeline', array( 'items' => array() ), $channel, $args )
 ```

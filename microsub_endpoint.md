@@ -23,7 +23,7 @@ add_filter( 'microsub_endpoint', 'my_microsub_endpoint_callback' );
 
 ## Files
 
-- [includes/class-microsub.php:158](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-microsub.php#L158)
+- [includes/class-microsub.php:162](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-microsub.php#L162)
 ```php
 \apply_filters( 'microsub_endpoint', \rest_url( 'microsub/1.0/endpoint' ) )
 ```

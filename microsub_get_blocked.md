@@ -24,7 +24,7 @@ add_filter( 'microsub_get_blocked', 'my_microsub_get_blocked_callback', 10, 3 );
 
 ## Files
 
-- [includes/class-rest-controller.php:660](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L660)
+- [includes/class-rest-controller.php:664](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L664)
 ```php
 \apply_filters( 'microsub_get_blocked', null, $channel, $user_id )
 ```

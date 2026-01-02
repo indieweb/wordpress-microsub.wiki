@@ -26,7 +26,7 @@ add_filter( 'microsub_timeline_remove', 'my_microsub_timeline_remove_callback', 
 
 ## Files
 
-- [includes/class-rest-controller.php:485](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L485)
+- [includes/class-rest-controller.php:489](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L489)
 ```php
 \apply_filters( 'microsub_timeline_remove', null, $channel, $entries, $user_id )
 ```

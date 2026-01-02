@@ -24,7 +24,7 @@ add_filter( 'microsub_order_channels', 'my_microsub_order_channels_callback', 10
 
 ## Files
 
-- [includes/class-rest-controller.php:359](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L359)
+- [includes/class-rest-controller.php:363](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L363)
 ```php
 \apply_filters( 'microsub_order_channels', null, $channels, $user_id )
 ```

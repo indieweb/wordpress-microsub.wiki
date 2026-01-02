@@ -26,7 +26,7 @@ add_filter( 'microsub_update_channel', 'my_microsub_update_channel_callback', 10
 
 ## Files
 
-- [includes/class-rest-controller.php:323](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L323)
+- [includes/class-rest-controller.php:327](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L327)
 ```php
 \apply_filters( 'microsub_update_channel', null, $uid, $name, $user_id )
 ```

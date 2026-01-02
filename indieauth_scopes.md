@@ -27,7 +27,7 @@ add_filter( 'indieauth_scopes', 'my_indieauth_scopes_callback' );
 
 ## Files
 
-- [includes/class-rest-controller.php:147](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L147)
+- [includes/class-rest-controller.php:151](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L151)
 ```php
 \apply_filters( 'indieauth_scopes', array() )
 ```

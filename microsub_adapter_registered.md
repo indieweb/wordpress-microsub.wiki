@@ -21,7 +21,7 @@ add_action( 'microsub_adapter_registered', 'my_microsub_adapter_registered_callb
 
 ## Files
 
-- [includes/class-adapter.php:99](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-adapter.php#L99)
+- [includes/class-adapter.php:103](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-adapter.php#L103)
 ```php
 \do_action( 'microsub_adapter_registered', $this )
 ```

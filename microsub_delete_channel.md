@@ -24,7 +24,7 @@ add_filter( 'microsub_delete_channel', 'my_microsub_delete_channel_callback', 10
 
 ## Files
 
-- [includes/class-rest-controller.php:339](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L339)
+- [includes/class-rest-controller.php:343](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L343)
 ```php
 \apply_filters( 'microsub_delete_channel', null, $uid, $user_id )
 ```

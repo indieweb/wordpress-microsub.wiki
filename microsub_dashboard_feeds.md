@@ -20,7 +20,7 @@ return $feeds;
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:447](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L447)
+- [includes/adapters/class-wordpress.php:451](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L451)
 ```php
 \apply_filters( 'microsub_dashboard_feeds', array() )
 ```
