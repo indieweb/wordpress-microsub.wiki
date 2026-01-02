@@ -32,10 +32,17 @@
 - [`microsub_unmute`](microsub_unmute)
 - [`microsub_update_channel`](microsub_update_channel)
 
+## class-utils.php
+
+- [`microsub_post_to_jf2`](microsub_post_to_jf2) Filters the jf2 formatted entry for a post.
+- [`the_content`](the_content)
+
 ## class-wordpress.php
 
-- [`microsub_dashboard_feeds`](microsub_dashboard_feeds) Filter to register dashboard RSS feeds with Microsub.
-- [`microsub_events_location`](microsub_events_location) Filter the location used for WordPress Events.
+- [`microsub_cache_duration`](microsub_cache_duration) Filters the cache duration for Microsub feeds.
+- [`microsub_dashboard_feeds`](microsub_dashboard_feeds) Filters the list of dashboard RSS feeds.
+- [`microsub_events_api_timeout`](microsub_events_api_timeout) Filters the timeout for events API requests.
+- [`microsub_events_location`](microsub_events_location) Filters the location used for WordPress Events.
 
 ## microsub.php
 

@@ -24,7 +24,7 @@ add_filter( 'microsub_search', 'my_microsub_search_callback', 10, 3 );
 
 ## Files
 
-- [includes/class-rest-controller.php:735](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L735)
+- [includes/class-rest-controller.php:727](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L727)
 ```php
 \apply_filters( 'microsub_search', null, $query, $user_id )
 ```

@@ -24,7 +24,7 @@ add_filter( 'microsub_preview', 'my_microsub_preview_callback', 10, 3 );
 
 ## Files
 
-- [includes/class-rest-controller.php:758](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L758)
+- [includes/class-rest-controller.php:750](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L750)
 ```php
 \apply_filters( 'microsub_preview', null, $url, $user_id )
 ```

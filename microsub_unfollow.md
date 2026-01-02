@@ -26,7 +26,7 @@ add_filter( 'microsub_unfollow', 'my_microsub_unfollow_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-rest-controller.php:574](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L574)
+- [includes/class-rest-controller.php:566](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L566)
 ```php
 \apply_filters( 'microsub_unfollow', null, $channel, $url, $user_id )
 ```

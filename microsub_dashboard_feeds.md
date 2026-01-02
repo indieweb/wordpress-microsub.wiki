@@ -1,18 +1,25 @@
 
-Filter to register dashboard RSS feeds with Microsub.
+Filters the list of dashboard RSS feeds.
 
 Plugins can use this to expose their dashboard RSS widgets.
 
-## Example
+## Auto-generated Example
 
-add_filter( 'microsub_dashboard_feeds', function( $feeds ) {
-$feeds[] = array(
-'id'   => 'my_plugin_news',
-'name' => __( 'My Plugin News', 'my-plugin' ),
-'url'  => 'https://example.com/feed/',
-);
-return $feeds;
-} );
+```php
+/**
+ * Filters the list of dashboard RSS feeds.
+ * 
+ * Plugins can use this to expose their dashboard RSS widgets.
+ *
+ * @param array $array 
+ * @return array The filtered value.
+ */
+function my_microsub_dashboard_feeds_callback( array array ) {
+    // Your code here.
+    return array;
+}
+add_filter( 'microsub_dashboard_feeds', 'my_microsub_dashboard_feeds_callback' );
+```
 
 ## Parameters
 
@@ -20,7 +27,7 @@ return $feeds;
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:451](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L451)
+- [includes/adapters/class-wordpress.php:623](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L623)
 ```php
 \apply_filters( 'microsub_dashboard_feeds', array() )
 ```
