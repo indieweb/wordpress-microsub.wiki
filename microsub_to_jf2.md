@@ -25,7 +25,7 @@ add_filter( 'microsub_to_jf2', 'my_microsub_to_jf2_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-adapter.php:499](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-adapter.php#L499)
+- [includes/class-adapter.php:504](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-adapter.php#L504)
 ```php
 \apply_filters( 'microsub_to_jf2', $jf2, $item )
 ```

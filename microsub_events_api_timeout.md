@@ -23,7 +23,7 @@ add_filter( 'microsub_events_api_timeout', 'my_microsub_events_api_timeout_callb
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:586](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L586)
+- [includes/adapters/class-wordpress.php:589](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L589)
 ```php
 \apply_filters( 'microsub_events_api_timeout', 8 )
 ```

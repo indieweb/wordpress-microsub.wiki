@@ -26,7 +26,7 @@ add_filter( 'microsub_timeline_mark_read', 'my_microsub_timeline_mark_read_callb
 
 ## Files
 
-- [includes/class-rest-controller.php:449](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L449)
+- [includes/class-rest-controller.php:490](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L490)
 ```php
 \apply_filters( 'microsub_timeline_mark_read', null, $channel, $entries, $user_id )
 ```

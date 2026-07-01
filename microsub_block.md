@@ -26,7 +26,7 @@ add_filter( 'microsub_block', 'my_microsub_block_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-rest-controller.php:680](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L680)
+- [includes/class-rest-controller.php:725](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L725)
 ```php
 \apply_filters( 'microsub_block', null, $channel, $url, $user_id )
 ```

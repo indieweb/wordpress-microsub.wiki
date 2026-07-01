@@ -25,7 +25,7 @@ add_filter( 'microsub_cache_duration', 'my_microsub_cache_duration_callback', 10
 
 ## Files
 
-- [includes/adapters/class-wordpress.php:379](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L379)
+- [includes/adapters/class-wordpress.php:382](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/adapters/class-wordpress.php#L382)
 ```php
 \apply_filters( 'microsub_cache_duration', $duration, $type )
 ```

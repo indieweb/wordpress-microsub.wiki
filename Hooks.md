@@ -12,6 +12,7 @@
 
 - [`indieauth_scopes`](indieauth_scopes) Filters the current token scopes.
 - [`microsub_block`](microsub_block)
+- [`microsub_capability`](microsub_capability) Filters the capability required to use Microsub without IndieAuth-provided scopes.
 - [`microsub_create_channel`](microsub_create_channel)
 - [`microsub_delete_channel`](microsub_delete_channel)
 - [`microsub_follow`](microsub_follow)

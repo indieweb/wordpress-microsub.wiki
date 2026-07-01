@@ -26,7 +26,7 @@ add_filter( 'microsub_follow', 'my_microsub_follow_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-rest-controller.php:539](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L539)
+- [includes/class-rest-controller.php:580](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L580)
 ```php
 \apply_filters( 'microsub_follow', null, $channel, $url, $user_id )
 ```

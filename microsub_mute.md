@@ -26,7 +26,7 @@ add_filter( 'microsub_mute', 'my_microsub_mute_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-rest-controller.php:613](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L613)
+- [includes/class-rest-controller.php:658](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L658)
 ```php
 \apply_filters( 'microsub_mute', null, $channel, $url, $user_id )
 ```

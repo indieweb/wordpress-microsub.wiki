@@ -24,7 +24,7 @@ add_filter( 'microsub_create_channel', 'my_microsub_create_channel_callback', 10
 
 ## Files
 
-- [includes/class-rest-controller.php:310](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L310)
+- [includes/class-rest-controller.php:322](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L322)
 ```php
 \apply_filters( 'microsub_create_channel', null, $name, $user_id )
 ```

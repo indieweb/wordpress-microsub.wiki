@@ -22,7 +22,7 @@ add_filter( 'microsub_get_channels', 'my_microsub_get_channels_callback', 10, 2 
 
 ## Files
 
-- [includes/class-rest-controller.php:276](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L276)
+- [includes/class-rest-controller.php:288](https://github.com/pfefferle/wordpress-microsub/blob/main/includes/class-rest-controller.php#L288)
 ```php
 \apply_filters( 'microsub_get_channels', array(), $user_id )
 ```
